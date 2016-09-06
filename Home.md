@@ -27,7 +27,9 @@ GPU Malware
 * address space addition
 
 SQL in Memory
-* see [SQL](SQL)
+* https://blogs.mcafee.com/mcafee-labs/brazilian-banking-malware-hides-in-sql-database
+* https://www.blackhat.com/presentations/bh-dc-09/Cerrudo/BlackHat-dc-09-Cerrudo-SQL-Anti-Forensics-slides.pdf
+* https://www.blackhat.com/presentations/bh-dc-09/Cerrudo/BlackHat-dc-09-Cerrudo-SQL-Anti-Forensics.pdf
 
 Integration between IDA or Hopper and Volatility
 * Hopper scripts examples: https://github.com/phracker/HopperScripts
