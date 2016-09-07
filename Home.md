@@ -61,6 +61,7 @@ Verification of current acquisition tools.
 
 Acquiring Linux memory samples
 * Figure out a way to embed System.map and get dwarf files embedded in the sample to avoid having to create profiles (or some other way).
+* See https://github.com/emdel/ksfinder
 
 OS X memory acquisition on 10.9+
 * Nothing works reliably these days
