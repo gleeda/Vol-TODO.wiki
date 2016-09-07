@@ -13,6 +13,7 @@ Caching
 
 Linux kernel identification
 * something like "imageinfo" for linux memory samples
+* See https://github.com/P1kachu/VolatilityProfileScan
 
 Multithread scanning
 * breaking up the memory sample into chunks and assigning chunks to each thread (or process if threading is too difficult) see: https://github.com/volatilityfoundation/volatility/tree/multiproc
